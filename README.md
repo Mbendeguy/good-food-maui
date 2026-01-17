@@ -1,152 +1,164 @@
-# Procédures Administratives - Cameroun
+#  Good Food – Application de commande de nourriture en ligne
 
-Application mobile multiplateforme développée avec .NET MAUI pour simplifier les démarches administratives au Cameroun. Cette application guide les utilisateurs à travers les différentes procédures administratives avec des informations détaillées sur les documents requis, les délais, les coûts et les bureaux compétents.
+**Good Food** est une application mobile multiplateforme développée avec **.NET MAUI** qui permet aux utilisateurs de **commander leurs repas en ligne facilement et rapidement**.  
+Elle offre une expérience moderne pour parcourir les menus, sélectionner des plats, passer commande et suivre l’état des commandes.
 
-## Description
+---
 
-Cette application a pour objectif de faciliter l'accès aux informations sur les procédures administratives camerounaises. Elle permet aux citoyens de :
+##  Présentation de l’application
 
-- Consulter les procédures administratives disponibles
-- Obtenir des informations détaillées sur chaque procédure (documents requis, délais, coûts)
-- Localiser les bureaux administratifs les plus proches
-- Explorer les procédures par catégorie
-- Suivre l'avancement de leurs démarches
+L’application permet aux utilisateurs de :
 
-## Fonctionnalités
+- Parcourir les menus de différents restaurants
+- Rechercher des plats par catégorie
+- Consulter les détails des plats (prix, description, images)
+- Ajouter des plats au panier
+- Passer des commandes en ligne
+- Suivre l’état de leurs commandes
 
-### Page d'accueil
-- Vue d'ensemble des statistiques (nombre de procédures, bureaux, assistance)
-- Procédures populaires en carrousel horizontal
-- Catégories de procédures avec navigation rapide
-- Navigation vers les différentes sections de l'application
+---
 
-### Onboarding
-- Expérience d'introduction pour les nouveaux utilisateurs
-- Présentation des fonctionnalités principales
+## Fonctionnalités principales
+
+###  Page d’accueil
+- Barre de recherche pour trouver un plat ou un restaurant
+- Mise en avant des plats populaires et des promotions
+- Catégories de repas (Plats principaux, Fast food, Salades, Fruits, Desserts)
+- Navigation fluide entre les différentes sections
+
+###  Onboarding
+- Écran d’introduction pour les nouveaux utilisateurs
+- Présentation des principales fonctionnalités
 - Affichage uniquement lors de la première utilisation
 
-### Détails des procédures
-- Informations complètes sur chaque procédure
-- Détails sur les documents requis
-- Délais de traitement
-- Coûts associés
-- Niveau de difficulté
-- Suivi de progression
+###  Détails des plats
+- Images du plat
+- Description détaillée
+- Prix
+- Options ou accompagnements (si disponibles)
+- Bouton d’ajout au panier
 
-### Catégories
-- Navigation par catégorie (État Civil, Entreprises, Fiscalité, Éducation, Transport)
-- Liste des procédures par catégorie
-- Accès rapide aux détails
+###  Catégories
+- Classement des plats par catégorie
+- Liste des plats disponibles dans chaque catégorie
+- Accès rapide aux détails d’un plat
 
-### Exploration
-- Recherche de procédures par mot-clé
+###  Exploration
+- Recherche de plats par mot-clé
 - Filtrage par catégorie
-- Liste complète de toutes les procédures disponibles
+- Consultation de l’ensemble des plats proposés
 
-### Bureaux administratifs
-- Liste des bureaux administratifs au Cameroun
-- Informations de contact (adresse, téléphone, email)
-- Horaires d'ouverture
-- Filtrage par région
-- Recherche par nom ou localisation
+###  Panier et commande
+- Ajout et suppression de plats
+- Modification des quantités
+- Calcul automatique du montant total
+- Validation et confirmation de la commande
 
-### À propos
-- Informations sur l'application
+### ℹ À propos
+- Informations sur l’application
 - Contact et support
-- Liens vers les réseaux sociaux
-- Avertissements et mentions légales
+- Mentions légales
 
-## Captures d'écran
+---
 
-### Splash Screen
-<img src="docs/screenshots/splashscreen.jpeg" width="300" alt="Splash Screen">
+##  Captures d’écran
 
-### Onboarding
-<table>
-<tr>
-<td><img src="docs/screenshots/onboarding1.jpeg" width="200" alt="Onboarding - Écran 1"></td>
-<td><img src="docs/screenshots/onboarding2.jpeg" width="200" alt="Onboarding - Écran 2"></td>
-<td><img src="docs/screenshots/onboarding3.jpeg" width="200" alt="Onboarding - Écran 3"></td>
-</tr>
-</table>
+### Page de chargement
+<img src="docs/screenshots/Launch.jpg" width="300" alt="Page d'accueil Good Food">
+<img src="docs/screenshots/ONBOARDIN.jpg" width="300" alt="Page d'accueil Good Food">
 
-### Page d'accueil
-<table>
-<tr>
-<td><img src="docs/screenshots/home.jpeg" width="300" alt="Page d'accueil"></td>
-<td><img src="docs/screenshots/home2.jpeg" width="300" alt="Page d'accueil - Vue 2"></td>
-</tr>
-</table>
+### Page de connexion
+<img src="docs/screenshots/SIGN IN.jpg" width="300" alt="Page d'accueil Good Food">
+<img src="docs/screenshots/SIGN UP.jpg" width="300" alt="Page d'accueil Good Food">
 
-### Détails d'une procédure
-<img src="docs/screenshots/procedure-detail.jpeg" width="300" alt="Détails d'une procédure">
+### Page d’accueil
+<img src="docs/screenshots/Home.jpg" width="300" alt="Page d'accueil Good Food">
 
-### Détails d'une catégorie
-<img src="docs/screenshots/category-detail.jpeg" width="300" alt="Détails d'une catégorie">
+### Catalogue des plats
+<img src="docs/screenshots/What_we_offer.jpg" width="300" alt="Catalogue des plats">
 
-### Exploration des procédures
-<img src="docs/screenshots/discover.jpeg" width="300" alt="Exploration des procédures">
+### Détails d’un plat
+<img src="docs/screenshots/Chicken burger.jpg" width="300" alt="Détails d’un plat">
 
-### Bureaux administratifs
-<img src="docs/screenshots/bureaux.jpeg" width="300" alt="Bureaux administratifs">
+### Panier
+<img src="docs/screenshots/Cart.jpg" width="300" alt="Panier de commande">
 
-### À propos
-<img src="docs/screenshots/about.jpeg" width="300" alt="À propos">
+### Page recherche
+<img src="docs/screenshots/search.jpg" width="300" alt="Suivi de commande">
 
-## Technologies utilisées
+### Notification
+<img src="docs/screenshots/Notification.jpg" width="300" alt="Suivi de commande">
 
-- **.NET MAUI** : Framework multiplateforme pour le développement d'applications mobiles
-- **C#** : Langage de programmation
-- **XAML** : Langage de balisage pour l'interface utilisateur
-- **MVVM** : Pattern d'architecture Model-View-ViewModel
-- **Dependency Injection** : Gestion des dépendances avec Microsoft.Extensions.DependencyInjection
+---
 
-## Structure du projet
+## 🛠️ Technologies utilisées
 
+- **.NET MAUI** – Développement multiplateforme
+- **C#** – Langage de programmation
+- **XAML** – Interface utilisateur
+- **MVVM** – Architecture Model-View-ViewModel
+- **Dependency Injection** – Gestion des dépendances
+
+---
+
+##  Structure du projet
 ```
-TP/
-├── Models/              # Modèles de données
-│   ├── Procedure.cs
-│   ├── Category.cs
-│   ├── Office.cs
-│   ├── Statistics.cs
-│   └── OnboardingItem.cs
-├── ViewModels/          # ViewModels pour le pattern MVVM
+GoodFood/
+├── Models/                         # Modèles de données
+│   ├── FoodItem.cs                 # Plat / repas
+│   ├── Category.cs                 # Catégories (Fast-food, Africain, Dessert…)
+│   ├── Restaurant.cs               # Restaurants partenaires
+│   ├── CartItem.cs                 # Articles du panier
+│   ├── Order.cs                    # Commandes
+│   ├── User.cs                     # Utilisateur
+│   └── OnboardingItem.cs           # Écrans d’introduction
+│
+├── ViewModels/                     # ViewModels (MVVM)
 │   ├── BaseViewModel.cs
-│   ├── HomeViewModel.cs
-│   ├── ProcedureDetailViewModel.cs
-│   ├── CategoryViewModel.cs
-│   ├── ExploreViewModel.cs
-│   ├── OfficesViewModel.cs
-│   ├── AboutViewModel.cs
+│   ├── HomeViewModel.cs             # Accueil (plats populaires, promos)
+│   ├── FoodDetailViewModel.cs       # Détails d’un plat
+│   ├── CategoryViewModel.cs         # Liste par catégorie
+│   ├── RestaurantViewModel.cs       # Restaurants
+│   ├── CartViewModel.cs             # Panier
+│   ├── OrderViewModel.cs            # Commandes
+│   ├── ProfileViewModel.cs          # Profil utilisateur
 │   ├── OnboardingViewModel.cs
 │   └── SplashViewModel.cs
-├── Views/               # Pages XAML
+│
+├── Views/                          # Pages XAML
 │   ├── HomePage.xaml
-│   ├── ProcedureDetailPage.xaml
+│   ├── FoodDetailPage.xaml
 │   ├── CategoryPage.xaml
-│   ├── ExplorePage.xaml
-│   ├── OfficesPage.xaml
-│   ├── AboutPage.xaml
+│   ├── RestaurantPage.xaml
+│   ├── CartPage.xaml
+│   ├── OrderPage.xaml
+│   ├── ProfilePage.xaml
 │   ├── OnboardingPage.xaml
 │   └── SplashPage.xaml
-├── Services/            # Services métier
+│
+├── Services/                       # Services métier
 │   ├── INavigationService.cs
 │   ├── NavigationService.cs
-│   ├── IStorageService.cs
+│   ├── IStorageService.cs           # Stockage local
 │   ├── StorageService.cs
-│   ├── IProcedureService.cs
-│   └── ProcedureService.cs
-├── Resources/           # Ressources (images, styles, polices)
-│   ├── Images/
-│   ├── Fonts/
-│   └── Styles/
-└── Platforms/          # Code spécifique aux plateformes
-    ├── Android/
-    ├── iOS/
-    ├── MacCatalyst/
-    └── Windows/
-```
+│   ├── IFoodService.cs              # Gestion des plats
+│   ├── FoodService.cs
+│   ├── IOrderService.cs             # Gestion des commandes
+│   └── OrderService.cs
+│
+├── Resources/                      # Ressources globales
+│   ├── Images/                      # Images des plats, logos
+│   ├── Fonts/                       # Polices
+│   └── Styles/                      # Styles XAML
+│
+├── Platforms/                      # Code spécifique aux plateformes
+│   ├── Android/
+│   ├── iOS/
+│   ├── MacCatalyst/
+│   └── Windows/
+│
+└── README.md                       # Documentation du projet
+
 
 ## Prérequis
 
@@ -237,16 +249,16 @@ Cette application est un guide informatif et ne remplace pas les conseils juridi
 ## Contact
 
 Pour toute question ou suggestion :
-- Email : martinienfokoue@gmail.com
-- Téléphone : +237 657 263 559
+- Email : ndongmbende@gmail.com
+- Téléphone : +237 656 586 188
 
 ## Auteur
 
-**Martinien Fokoue**
+**Ndong Mbende**
 
 Développé dans le cadre d'un projet académique.
 
 ---
 
-Dernière mise à jour : 2025
+
 
